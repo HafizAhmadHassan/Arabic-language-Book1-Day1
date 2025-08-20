@@ -1,4 +1,4 @@
-# Arabic-language-1
+# Arabic-language-Book1-Day1
 Ana Ataalam , Aina tataalam, al lughat alrabiya
 Bi Markaz il furqan
 Ma Haza
